@@ -1,0 +1,47 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+.venv/
+venv/
+.env
+
+# PyInstaller 打包产物
+build/
+dist/
+*.spec
+
+# .NET / C# 构建产物
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+*.user
+*.suo
+*.cache
+
+# 本地工具与压缩包（如 SDK、发布包）
+.tools/
+*.zip
+
+# 游戏存档与数据库
+*.sav
+*.db
+MadGamesTycoon2/save_tools/save/
+
+# 文档 / 草稿
+docs/
+
+# IDE / 编辑器
+.vs/
+.idea/
+*.swp
+*~
+
+# 系统文件
+Thumbs.db
+Desktop.ini
+.DS_Store
