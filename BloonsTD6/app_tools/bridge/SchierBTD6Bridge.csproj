@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AssemblyName>SchierBTD6Bridge</AssemblyName>
+    <RootNamespace>SchierBTD6Bridge</RootNamespace>
+    <OutputPath>bin\</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <BTD6_ROOT Condition="'$(BTD6_ROOT)' == ''">D:\SteamLibrary\steamapps\common\BloonsTD6</BTD6_ROOT>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="CashController.cs" />
+    <Compile Remove="PipeServer.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="MelonLoader">
+      <HintPath>$(BTD6_ROOT)\MelonLoader\net6\MelonLoader.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>
